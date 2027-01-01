@@ -30,13 +30,13 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
-    "@tailwindcss/postcss": "^4.3.3",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/geojson": "^7946.0.16",
     "@types/luxon": "^3.7.6",
-    "autoprefixer": "^10.5.4",
+    "autoprefixer": "^10.7.1",
     "eslint": "^10.17.0",
-    "eslint-config-next": "^16.2.12",
-    "postcss": "^8.5.32",
+    "eslint-config-next": "^16.5.3",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5"
   }
 }

@@ -5,6 +5,13 @@
   "engines": {
     "node": ">=24.0.0"
   },
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "version": ">=11.10.0",
+      "onFail": "error"
+    }
+  },
   "scripts": {
     "predev": "node ./scripts/copy-maplibre-worker.mjs",
     "dev": "next dev",
